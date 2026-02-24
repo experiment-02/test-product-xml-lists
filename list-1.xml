@@ -1,0 +1,25 @@
+<rss>
+    <channel>
+        <item>
+            <image_link>http://www.dataforceapi.com/23-large_default/pack-mug-framed-poster.jpg</image_link>
+            <title>Pack Mug + Framed poster</title>
+            <id>pack_mug_and_poster_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>90</sale_price>
+            <price>100</price>
+            <link>http://www.dataforceapi.com/home-accessories/15-pack-mug-framed-poster.html/</link>
+            <in_stock>1</in_stock>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/1-large_default/hummingbird-printed-t-shirt.jpg</image_link>
+            <title>Hummingbird Printed T-Shirt</title>
+            <id>hummingbird_tshirt_1</id>
+            <google_product_category>Clothes > Men</google_product_category>
+            <sale_price>60</sale_price>
+            <price>80</price>
+            <link>
+                http://www.dataforceapi.com/men/1-2-hummingbird-printed-t-shirt.html#/1-size-s/11-color-black</link>
+            <in_stock>1</in_stock>
+        </item>
+    </channel>
+</rss>
