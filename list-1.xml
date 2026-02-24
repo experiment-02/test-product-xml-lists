@@ -17,8 +17,7 @@
             <google_product_category>Clothes > Men</google_product_category>
             <sale_price>60</sale_price>
             <price>80</price>
-            <link>
-                http://www.dataforceapi.com/men/1-2-hummingbird-printed-t-shirt.html#/1-size-s/11-color-black</link>
+            <link>http://www.dataforceapi.com/men/1-2-hummingbird-printed-t-shirt.html#/1-size-s/11-color-black</link>
             <in_stock>1</in_stock>
         </item>
     </channel>
