@@ -7,8 +7,9 @@
             <google_product_category>Accessories > Home Accessories</google_product_category>
             <sale_price>90</sale_price>
             <price>100</price>
-            <link>http://www.dataforceapi.com/home-accessories/15-pack-mug-framed-poster.html/</link>
+            <link>http://www.dataforceapi.com/en/home-accessories/15-pack-mug-framed-poster.html</link>
             <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
         </item>
         <item>
             <image_link>http://www.dataforceapi.com/1-large_default/hummingbird-printed-t-shirt.jpg</image_link>
@@ -17,8 +18,196 @@
             <google_product_category>Clothes > Men</google_product_category>
             <sale_price>60</sale_price>
             <price>80</price>
-            <link>http://www.dataforceapi.com/men/1-2-hummingbird-printed-t-shirt.html#/1-size-s/11-color-black</link>
+            <link>http://www.dataforceapi.com/en/men/1-1-hummingbird-printed-t-shirt.html#/1-size-s/8-color-white</link>
             <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/21-home_default/brown-bear-printed-sweater.jpg</image_link>
+            <title>Brown Bear Printed Sweater</title>
+            <id>brown_bear_sweater_1</id>
+            <google_product_category>Clothes > Women</google_product_category>
+            <sale_price>28.72</sale_price>
+            <price>35.90</price>
+            <link>http://www.dataforceapi.com/en/women/2-9-brown-bear-printed-sweater.html#/1-size-s</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/3-home_default/the-best-is-yet-to-come-framed-poster.jpg</image_link>
+            <title>The Best Is Yet To Come Framed Poster</title>
+            <id>best_yet_to_come_poster_1</id>
+            <google_product_category>Art</google_product_category>
+            <sale_price>29.00</sale_price>
+            <price>29.00</price>
+            <link>http://www.dataforceapi.com/en/art/3-13-the-best-is-yet-to-come-framed-poster.html#/19-dimension-40x60cm</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/4-home_default/the-adventure-begins-framed-poster.jpg</image_link>
+            <title>The Adventure Begins Framed Poster</title>
+            <id>adventure_begins_poster_1</id>
+            <google_product_category>Art</google_product_category>
+            <sale_price>29.00</sale_price>
+            <price>29.00</price>
+            <link>http://www.dataforceapi.com/en/art/4-16-the-adventure-begins-framed-poster.html#/19-dimension-40x60cm</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/5-home_default/today-is-a-good-day-framed-poster.jpg</image_link>
+            <title>Today Is A Good Day Framed Poster</title>
+            <id>today_good_day_poster_1</id>
+            <google_product_category>Art</google_product_category>
+            <sale_price>29.00</sale_price>
+            <price>29.00</price>
+            <link>http://www.dataforceapi.com/en/art/5-19-today-is-a-good-day-framed-poster.html#/19-dimension-40x60cm</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/6-home_default/mug-the-best-is-yet-to-come.jpg</image_link>
+            <title>Mug The Best Is Yet To Come</title>
+            <id>mug_best_yet_to_come_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>11.90</sale_price>
+            <price>11.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/6-mug-the-best-is-yet-to-come.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/7-home_default/mug-the-adventure-begins.jpg</image_link>
+            <title>Mug The Adventure Begins</title>
+            <id>mug_adventure_begins_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>11.90</sale_price>
+            <price>11.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/7-mug-the-adventure-begins.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/8-home_default/mug-today-is-a-good-day.jpg</image_link>
+            <title>Mug Today Is A Good Day</title>
+            <id>mug_today_good_day_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>11.90</sale_price>
+            <price>11.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/8-mug-today-is-a-good-day.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/9-home_default/mountain-fox-cushion.jpg</image_link>
+            <title>Mountain Fox Cushion</title>
+            <id>mountain_fox_cushion_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>18.90</sale_price>
+            <price>18.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/9-22-mountain-fox-cushion.html#/8-color-white</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1>abc</promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/11-home_default/brown-bear-cushion.jpg</image_link>
+            <title>Brown Bear Cushion</title>
+            <id>brown_bear_cushion_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>18.90</sale_price>
+            <price>18.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/10-24-brown-bear-cushion.html#/8-color-white</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/13-home_default/hummingbird-cushion.jpg</image_link>
+            <title>Hummingbird Cushion</title>
+            <id>hummingbird_cushion_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>18.90</sale_price>
+            <price>18.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/11-26-hummingbird-cushion.html#/8-color-white</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/15-home_default/mountain-fox-vector-graphics.jpg</image_link>
+            <title>Mountain Fox - Vector Graphics</title>
+            <id>mountain_fox_vector_1</id>
+            <google_product_category>Art</google_product_category>
+            <sale_price>9.00</sale_price>
+            <price>9.00</price>
+            <link>http://www.dataforceapi.com/en/art/12-mountain-fox-vector-graphics.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/16-home_default/brown-bear-vector-graphics.jpg</image_link>
+            <title>Brown Bear - Vector Graphics</title>
+            <id>brown_bear_vector_1</id>
+            <google_product_category>Art</google_product_category>
+            <sale_price>9.00</sale_price>
+            <price>9.00</price>
+            <link>http://www.dataforceapi.com/en/art/13-brown-bear-vector-graphics.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/17-home_default/hummingbird-vector-graphics.jpg</image_link>
+            <title>Hummingbird - Vector Graphics</title>
+            <id>hummingbird_vector_1</id>
+            <google_product_category>Art</google_product_category>
+            <sale_price>9.00</sale_price>
+            <price>9.00</price>
+            <link>http://www.dataforceapi.com/en/art/14-hummingbird-vector-graphics.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/18-home_default/mountain-fox-notebook.jpg</image_link>
+            <title>Mountain Fox Notebook</title>
+            <id>mountain_fox_notebook_1</id>
+            <google_product_category>Accessories > Stationery</google_product_category>
+            <sale_price>12.90</sale_price>
+            <price>12.90</price>
+            <link>http://www.dataforceapi.com/en/stationery/16-28-mountain-fox-notebook.html#/22-paper_type-ruled</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/19-home_default/brown-bear-notebook.jpg</image_link>
+            <title>Brown Bear Notebook</title>
+            <id>brown_bear_notebook_1</id>
+            <google_product_category>Accessories > Stationery</google_product_category>
+            <sale_price>12.90</sale_price>
+            <price>12.90</price>
+            <link>http://www.dataforceapi.com/en/stationery/17-32-brown-bear-notebook.html#/22-paper_type-ruled</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/20-home_default/hummingbird-notebook.jpg</image_link>
+            <title>Hummingbird Notebook</title>
+            <id>hummingbird_notebook_1</id>
+            <google_product_category>Accessories > Stationery</google_product_category>
+            <sale_price>12.90</sale_price>
+            <price>12.90</price>
+            <link>http://www.dataforceapi.com/en/stationery/18-36-hummingbird-notebook.html#/22-paper_type-ruled</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
+        </item>
+        <item>
+            <image_link>http://www.dataforceapi.com/22-home_default/customizable-mug.jpg</image_link>
+            <title>Customizable Mug</title>
+            <id>customizable_mug_1</id>
+            <google_product_category>Accessories > Home Accessories</google_product_category>
+            <sale_price>13.90</sale_price>
+            <price>13.90</price>
+            <link>http://www.dataforceapi.com/en/home-accessories/19-customizable-mug.html</link>
+            <in_stock>1</in_stock>
+            <promotion_campaign_1></promotion_campaign_1>
         </item>
     </channel>
 </rss>
